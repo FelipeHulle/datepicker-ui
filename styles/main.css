@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+.section-1 {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 3rem;
+    margin-top: 2rem;
+}
+
+.inputs {
+    font-size: 2rem;
+    width: 20rem;
+}
+
+.calendar {
+    display: flex;
+    gap: 1rem;
+    font-size: 3rem;
+    margin-top: 2rem;
+    justify-content: center;
+    position: relative;
+}
+
+
+td {
+    height: 10rem; 
+    width: 20rem;
+    border: black 0.2rem solid;
+    text-align: center;
+    vertical-align: middle;
+    padding: 3rem;
+}
+
+tr{
+    display: flex;
+    justify-content: space-around;
+    
+}
